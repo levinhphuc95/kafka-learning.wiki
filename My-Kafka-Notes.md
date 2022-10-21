@@ -1,7 +1,7 @@
 Welcome to the Kafka-learning wiki!
 
 ## Topic: a particular stream of data
-- Like a table in a database
+- Like a table in a database (without all the constraints)
 - You can have as many topics as you want
 - A topic is identified by its **name**
 - Any kind of message format
