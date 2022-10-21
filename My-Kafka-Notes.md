@@ -31,14 +31,14 @@ Welcome to the Kafka-learning wiki!
 ![Screenshot from 2022-10-21 09-39-30](https://user-images.githubusercontent.com/72752302/197098680-08d3903b-deed-4df9-8089-cdbc049ff44b.png)
 
 - **Kafka message Serializer**
-	- Kafka only accepts bytes as an input from producers and sends bytes out as an output to consumers
+	- Kafka only accepts bytes as input from producers and sends bytes out as output to consumers
 	- Message Serialization means transforming objects/data into bytes
 	- Common Serializers: String (incl. Json), Int, Float, Avro, Protobuf
 
 - **Producer Acknowledgment**
 	- acks=0: Producer won't wait for an acknowledgment (possible data loss)
 	- acks=1: Producer will wait for leader acknowledgment(limited data loss)
-	- acks=all" Leader + replicas acknowledgment (no data loss)
+	- acks="all": Leader + replicas acknowledgment (no data loss)
 
 ## Consumers
 - Consumers read data from a topic - pull model
