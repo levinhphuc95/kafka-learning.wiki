@@ -41,7 +41,7 @@ Welcome to the Kafka-learning wiki!
 	- acks="all": Leader + replicas acknowledgment (no data loss)
 
 ## Consumers
-- Consumers read data from a topic - pull model
+- Consumers read data from a topic
 - Consumers automatically know which broker to read from
 - In case of Kafka broker failures, Consumers know how to recover
 - Data is read in order from low to high offset **within each partition**
