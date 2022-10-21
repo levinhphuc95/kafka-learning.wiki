@@ -86,6 +86,8 @@ Welcome to the Kafka-learning wiki!
 
 ![Screenshot from 2022-10-21 10-15-14](https://user-images.githubusercontent.com/72752302/197103290-0a32b1a1-cee3-4169-b90c-1db50a695ddc.png)
 
+![Screenshot from 2022-10-21 10-40-11](https://user-images.githubusercontent.com/72752302/197106364-c28fa0ec-58c6-4410-873b-8aa736291f3a.png)
+
 ## Topic replication factor
 - Topic should have a replication factor > 1 (usually between 2 and 3, in case a broker is down, another broker can serve the data)
 
