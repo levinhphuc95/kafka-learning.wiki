@@ -93,3 +93,12 @@ Welcome to the Kafka-learning wiki!
 
 - At any time only one broker can be a leader for a given partition, producers can only send data to the broker that is the leader of a partition
 - Since Kafka 2.4, it is possible to configure consumers to read from the closest replica, this may help improve latency, and also decrease network costs if using the cloud
+
+
+## Kafka Stream API
+- Kafka Streams is a client library for processing and analyzing data stored in Kafka.
+
+Read more about Kafka Stream API:
+https://kafka.apache.org/33/documentation/streams/core-concepts
+
+![Kafka Stream](https://www.baeldung.com/wp-content/uploads/2021/06/Screenshot-2021-05-28-at-10.14.34.png)
